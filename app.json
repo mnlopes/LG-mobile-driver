@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "LG Chauffeurs Driver",
+    "slug": "lg-chauffeurs-driver",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "lgdriver",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A1A36"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.lgchauffeurs.driver",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Precisamos da sua localização para registar as coordenadas GPS durante os serviços.",
+        "NSLocationAlwaysUsageDescription": "Precisamos da sua localização para tracking durante os serviços."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A1A36"
+      },
+      "package": "com.lgchauffeurs.driver",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Permitir que LG Chauffeurs use a sua localização para tracking de serviços."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#0A1A36"
+        }
+      ]
+    ],
+    "extra": {
+      "apiUrl": "https://lgchauffeurs.com",
+      "eas": {
+        "projectId": "lg-chauffeurs-driver"
+      }
+    }
+  }
+}
